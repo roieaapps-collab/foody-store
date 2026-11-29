@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>إتمام الطلب — متجر فودي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,59 +15,98 @@
 
 <header class="site-header">
   <div class="header-inner">
-    <a class="logo" href="index.html">متجر فودي <small>Foody</small></a>
+    <a class="logo" href="index.html">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C7 7 4 11 4 15a8 8 0 0 0 16 0c0-4-3-8-8-13Z" fill="#fff"/><path d="M12 8v10" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      <span>متجر فودي<small>FOODY • فاخر وطازج</small></span>
+    </a>
     <nav class="main-nav">
       <a href="index.html">الرئيسية</a>
+      <a href="index.html#categories-section">التصنيفات</a>
+      <a href="index.html#products-section">المنتجات</a>
       <a href="cart.html">السلة</a>
       <button class="cart-btn" type="button" onclick="openCart()">السلة <span class="cart-count">0</span></button>
     </nav>
   </div>
 </header>
 
-<main class="container">
+<section class="page-hero">
   <p class="breadcrumb"><a href="index.html">الرئيسية</a> / <a href="cart.html">السلة</a> / إتمام الطلب</p>
   <h1>إتمام الطلب</h1>
+  <p>خطوة واحدة تفصلك عن طلبك — الدفع عند الاستلام</p>
+</section>
 
-  <div class="notice"><strong>تنبيه:</strong> هذه نسخة استعراض فقط. عند الضغط على «تأكيد الطلب» سيظهر رقم طلب تجريبي وهمي، ولن يُحفظ الطلب أو يُرسل لأحد. الطلب الحقيقي يكون من النسخة الكاملة (PHP + MySQL) على Hostinger.</div>
+<main class="container">
+  <div style="padding-top:28px">
+    <div class="notice"><strong>تنبيه:</strong> هذه نسخة استعراض فقط. عند الضغط على «تأكيد الطلب» سيظهر رقم طلب تجريبي وهمي، ولن يُحفظ الطلب أو يُرسل لأحد. الطلب الحقيقي يكون من النسخة الكاملة (PHP + MySQL) على Hostinger.</div>
 
-  <div class="thankyou" id="checkout-success" style="display:none">
-    <h2>تم استلام طلبك التجريبي بنجاح</h2>
-    <p>رقم الطلب التجريبي:</p>
-    <div class="order-number" id="demo-order-number"></div>
-    <p>الإجمالي التجريبي: <strong id="demo-order-total"></strong> — الدفع عند الاستلام</p>
-    <p class="muted">هذا طلب وهمي لأغراض العرض فقط، ولم يتم حفظه أو إرساله.</p>
-    <p><a class="btn" href="index.html">العودة للمتجر</a></p>
-  </div>
+    <div class="thankyou" id="checkout-success" style="display:none">
+      <h2>تم استلام طلبك التجريبي بنجاح</h2>
+      <p>رقم الطلب التجريبي:</p>
+      <div class="order-number" id="demo-order-number"></div>
+      <p>الإجمالي التجريبي: <strong id="demo-order-total"></strong> — الدفع عند الاستلام</p>
+      <p class="muted">هذا طلب وهمي لأغراض العرض فقط، ولم يتم حفظه أو إرساله.</p>
+      <p><a class="btn btn-gold" href="index.html">العودة للمتجر</a></p>
+    </div>
 
-  <div class="checkout-grid" id="checkout-form">
-    <form class="checkout-form" onsubmit="return submitDemoOrder(event)">
-      <label>الاسم الكامل
-        <input type="text" id="customer_name" required placeholder="مثال: أحمد محمد">
-      </label>
-      <label>رقم الهاتف
-        <input type="tel" id="phone" required placeholder="01xxxxxxxxx" dir="ltr" style="text-align:right">
-      </label>
-      <label>العنوان
-        <textarea id="address" required rows="3" placeholder="الشارع، رقم العمارة، الشقة"></textarea>
-      </label>
-      <label>المدينة
-        <input type="text" id="city" placeholder="مثال: المنصورة">
-      </label>
-      <label>ملاحظات (اختياري)
-        <textarea id="notes" rows="2" placeholder="أي ملاحظات عن الطلب أو التوصيل"></textarea>
-      </label>
-      <div class="payment-note">طريقة الدفع: <strong>الدفع عند الاستلام</strong></div>
-      <button class="btn" type="submit">تأكيد الطلب (تجريبي)</button>
-      <a class="btn btn-secondary" href="cart.html">العودة للسلة</a>
-    </form>
-    <div class="order-summary" id="checkout-summary"></div>
+    <div class="checkout-grid" id="checkout-form">
+      <form class="checkout-form" onsubmit="return submitDemoOrder(event)">
+        <label>الاسم الكامل
+          <input type="text" id="customer_name" required placeholder="مثال: أحمد محمد">
+        </label>
+        <label>رقم الهاتف
+          <input type="tel" id="phone" required placeholder="01xxxxxxxxx" dir="ltr" style="text-align:right">
+        </label>
+        <label>العنوان
+          <textarea id="address" required rows="3" placeholder="الشارع، رقم العمارة، الشقة"></textarea>
+        </label>
+        <label>المدينة
+          <input type="text" id="city" placeholder="مثال: المنصورة">
+        </label>
+        <label>ملاحظات (اختياري)
+          <textarea id="notes" rows="2" placeholder="أي ملاحظات عن الطلب أو التوصيل"></textarea>
+        </label>
+        <div class="payment-note">طريقة الدفع: <strong>الدفع عند الاستلام</strong> — توصيل مجاني للطلبات فوق 500 ج.م</div>
+        <button class="btn btn-gold" type="submit">تأكيد الطلب (تجريبي)</button>
+        <a class="btn btn-secondary" href="cart.html">العودة للسلة</a>
+      </form>
+      <div class="order-summary" id="checkout-summary"></div>
+    </div>
   </div>
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <p><strong>متجر فودي — Foody</strong></p>
-    <p>مواد غذائية ومعلبات — جودة عالية وأسعار مناسبة.</p>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">متجر فودي <small>FOODY</small></div>
+        <p>متجرك الأول للمواد الغذائية والمعلبات — جودة فاخرة، أسعار منافسة، وتوصيل سريع لحد باب البيت.</p>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html#categories-section">التصنيفات</a>
+        <a href="index.html#products-section">كل المنتجات</a>
+        <a href="cart.html">سلة التسوق</a>
+      </div>
+      <div>
+        <h3>التصنيفات</h3>
+        <a href="index.html#categories-section">معلبات</a>
+        <a href="index.html#categories-section">زيوت وسمن</a>
+        <a href="index.html#categories-section">أرز ومكرونة وبقوليات</a>
+        <a href="index.html#categories-section">مشروبات</a>
+        <a href="index.html#categories-section">ألبان وأجبان</a>
+        <a href="index.html#categories-section">حلويات وسناكس</a>
+      </div>
+      <div>
+        <h3>تواصل معنا</h3>
+        <p>خدمة العملاء: يومياً من 9 صباحاً حتى 11 مساءً</p>
+        <p>التوصيل: جميع المحافظات</p>
+        <p>الدفع: كاش عند الاستلام</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 متجر فودي — Foody • نسخة استعراض فقط (Demo) — الطلبات هنا تجريبية ولا يتم تنفيذها.</div>
   </div>
 </footer>
 
