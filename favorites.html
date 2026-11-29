@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المفضلة — متجر فودي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="demo-banner">نسخة استعراض فقط — للعرض على GitHub Pages، بدون دفع حقيقي وبدون حفظ طلبات.</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C7 7 4 11 4 15a8 8 0 0 0 16 0c0-4-3-8-8-13Z" fill="#fff"/><path d="M12 8v10" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      <span>متجر فودي<small>FOODY • فاخر وطازج</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#categories-section">التصنيفات</a>
+      <a href="index.html#products-section">المنتجات</a>
+      <a href="cart.html">السلة</a>
+      <a class="fav-link active" href="favorites.html">♥ المفضلة <span class="fav-count">0</span></a>
+      <button class="cart-btn" type="button" onclick="openCart()">السلة <span class="cart-count">0</span></button>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <p class="breadcrumb"><a href="index.html">الرئيسية</a> / المفضلة</p>
+  <h1>منتجاتي المفضلة ♥</h1>
+  <p id="favorites-count">0 منتج في المفضلة</p>
+</section>
+
+<main class="container">
+  <div style="padding-top:28px">
+    <div id="favorites-actions" style="display:none; gap:10px; margin-bottom:16px">
+      <button class="btn btn-gold" type="button" onclick="addAllFavsToCart()">أضف الكل إلى السلة</button>
+      <a class="btn btn-secondary" href="index.html">متابعة التسوق</a>
+    </div>
+    <div id="favorites-body"></div>
+    <div class="notice">المفضلة محفوظة في متصفحك (localStorage) وستبقى حتى بعد إغلاق الصفحة.</div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">متجر فودي <small>FOODY</small></div>
+        <p>متجرك الأول للمواد الغذائية والمعلبات — جودة فاخرة، أسعار منافسة، وتوصيل سريع لحد باب البيت.</p>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html#categories-section">التصنيفات</a>
+        <a href="index.html#products-section">كل المنتجات</a>
+        <a href="cart.html">سلة التسوق</a>
+      </div>
+      <div>
+        <h3>التصنيفات</h3>
+        <a href="index.html#categories-section">معلبات</a>
+        <a href="index.html#categories-section">زيوت وسمن</a>
+        <a href="index.html#categories-section">أرز ومكرونة وبقوليات</a>
+        <a href="index.html#categories-section">مشروبات</a>
+        <a href="index.html#categories-section">ألبان وأجبان</a>
+        <a href="index.html#categories-section">حلويات وسناكس</a>
+      </div>
+      <div>
+        <h3>تواصل معنا</h3>
+        <p>خدمة العملاء: يومياً من 9 صباحاً حتى 11 مساءً</p>
+        <p>التوصيل: جميع المحافظات</p>
+        <p>الدفع: كاش عند الاستلام</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 متجر فودي — Foody • نسخة استعراض فقط (Demo) — الطلبات هنا تجريبية ولا يتم تنفيذها.</div>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="سلة التسوق">
+  <div class="cart-drawer-head">
+    <h2>سلة التسوق</h2>
+    <button class="btn btn-secondary btn-small" type="button" onclick="closeCart()">إغلاق ✕</button>
+  </div>
+  <div class="cart-drawer-body" id="cart-drawer-body"></div>
+  <div class="cart-drawer-foot" id="cart-drawer-foot"></div>
+</aside>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
