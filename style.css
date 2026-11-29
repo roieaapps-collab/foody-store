@@ -597,3 +597,91 @@ button { font-family: inherit; }
 .fav-info h3 { margin: 0; font-size: 1.05rem; }
 .fav-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 @media (max-width: 700px) { .fav-row { flex-wrap: wrap; } }
+
+/* ---------- تطويرات 2: سلايدر تفاصيل المنتج + فلتر جانبي متقدم ---------- */
+
+/* خط الماركة والحجم */
+.product-brand-size { color: var(--muted); font-size: .86rem; margin: 0; font-weight: 700; }
+.detail-brand-size { color: var(--muted); font-size: .98rem; margin: 0 0 6px; }
+.detail-brand-size strong { color: var(--emerald); }
+
+/* سلايدر تفاصيل المنتج */
+.detail-slider { outline: none; }
+.detail-slider:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: var(--radius-sm); }
+.slider-main-wrap { position: relative; border-radius: var(--radius-sm); overflow: hidden; background: var(--cream); }
+.slider-main { width: 100%; height: 420px; object-fit: cover; display: block; transition: opacity .3s; }
+.slider-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 46px; height: 46px; border-radius: 50%; border: none; cursor: pointer;
+  background: rgba(255, 255, 255, .94); color: var(--emerald);
+  font-size: 1.7rem; font-weight: 900; line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .25);
+  transition: transform .25s, background .25s, color .25s; z-index: 3;
+}
+.slider-arrow:hover { background: var(--gold); color: #fff; transform: translateY(-50%) scale(1.1); }
+.slider-arrow.prev { inset-inline-start: 12px; }
+.slider-arrow.next { inset-inline-end: 12px; }
+.slider-main-wrap .badge { top: 14px; inset-inline-start: 14px; }
+.slider-dots { display: flex; gap: 8px; justify-content: center; margin-top: 12px; }
+.slider-dot {
+  width: 11px; height: 11px; border-radius: 50%; border: none; cursor: pointer;
+  background: #D8D2C2; padding: 0; transition: all .25s;
+}
+.slider-dot.active { background: var(--gold); transform: scale(1.3); }
+.slider-thumbs { display: flex; gap: 10px; margin-top: 12px; }
+.slider-thumb {
+  border: 2.5px solid transparent; border-radius: 12px; padding: 0; cursor: pointer;
+  overflow: hidden; background: none; width: 84px; height: 64px; flex-shrink: 0;
+  transition: border-color .25s, transform .25s; opacity: .75;
+}
+.slider-thumb:hover { transform: translateY(-2px); opacity: 1; }
+.slider-thumb.active { border-color: var(--gold); opacity: 1; box-shadow: 0 6px 16px rgba(201, 162, 39, .35); }
+.slider-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 800px) { .slider-main { height: 300px; } }
+
+/* تخطيط المتجر: شريط فلاتر + شبكة منتجات */
+.filters-toggle {
+  display: none; width: 100%; margin: 4px 0 12px; padding: 12px;
+  background: var(--emerald); color: #fff; border: none; border-radius: var(--radius-sm);
+  font-weight: 800; font-size: 1rem; cursor: pointer;
+}
+.shop-layout { display: grid; grid-template-columns: 268px 1fr; gap: 22px; align-items: start; margin-top: 6px; }
+.shop-main { min-width: 0; }
+.shop-main .products-grid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.filters-sidebar { position: sticky; top: 84px; }
+.filters-card {
+  background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 18px; box-shadow: var(--shadow);
+}
+.filters-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+.filters-head h3 { margin: 0; color: var(--emerald); font-size: 1.15rem; font-weight: 900; }
+.filter-group { border-top: 1px solid #F1EDE3; padding: 14px 0 4px; }
+.filter-group:first-of-type { border-top: none; }
+.filter-group h4 { margin: 0 0 10px; color: var(--emerald); font-size: 1rem; font-weight: 900; }
+.filter-group h4::after { content: ""; display: block; width: 28px; height: 3px; background: var(--gold); border-radius: 3px; margin-top: 5px; }
+.filter-option {
+  display: flex; align-items: center; gap: 8px; padding: 6px 2px;
+  font-weight: 700; font-size: .93rem; color: var(--ink); cursor: pointer;
+  border-radius: 8px; transition: background .2s;
+}
+.filter-option:hover { background: var(--cream); }
+.filter-option input { width: 18px; height: 18px; accent-color: var(--emerald-2); cursor: pointer; flex-shrink: 0; }
+.filter-count {
+  margin-inline-start: auto; background: var(--gold-soft); color: #8A6D00;
+  border-radius: 999px; padding: 1px 9px; font-size: .78rem; font-weight: 900;
+}
+.price-range { display: flex; gap: 10px; }
+.price-range label { font-weight: 700; font-size: .9rem; color: var(--emerald); display: flex; align-items: center; gap: 6px; }
+.price-range input[type="number"] {
+  width: 82px; padding: 8px 10px; border: 1.5px solid var(--border);
+  border-radius: 999px; font-family: inherit; font-size: .95rem;
+}
+#price-range { width: 100%; accent-color: var(--gold); margin-top: 12px; cursor: pointer; }
+.price-range-label { font-size: .88rem; font-weight: 800; color: var(--emerald); margin-top: 4px; }
+@media (max-width: 900px) {
+  .shop-layout { grid-template-columns: 1fr; }
+  .filters-toggle { display: block; }
+  .filters-sidebar { position: static; display: none; }
+  .filters-sidebar.open { display: block; }
+}

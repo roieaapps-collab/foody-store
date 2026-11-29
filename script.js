@@ -48,34 +48,34 @@ function starsOnly(rating) {
 }
 
 var PRODUCTS = [
-  { id: 1,  cat: 1, name: 'تونة قطع في الزيت 185 جم', price: 68,  old: 78,  stock: 120, img: 'https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80', desc: 'تونة قطع فاخرة في زيت نباتي، جاهزة للسلطات والسندوتشات.' },
-  { id: 2,  cat: 1, name: 'فول مدمس معلب 400 جم', price: 22,  old: null, stock: 200, img: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80', desc: 'فول مدمس جاهز على الأكل، بطعم بلدي أصيل.' },
-  { id: 3,  cat: 1, name: 'ذرة حلوة معلبة 400 جم', price: 38,  old: null, stock: 150, img: 'https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80', desc: 'ذرة حلوة ذهبية للسلطات والبيتزا.' },
-  { id: 4,  cat: 1, name: 'صلصة طماطم 400 جم', price: 28,  old: 32,  stock: 180, img: 'https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?auto=format&fit=crop&w=800&q=80', desc: 'صلصة طماطم مركزة بطعم طبيعي للطبخ اليومي.' },
-  { id: 5,  cat: 1, name: 'حمص معلب 400 جم', price: 32,  old: null, stock: 140, img: 'https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=800&q=80', desc: 'حمص جاهز للسلطات والفتة والحمص بالطحينة.' },
-  { id: 6,  cat: 2, name: 'زيت عباد الشمس 1 لتر', price: 95,  old: 110, stock: 100, img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', desc: 'زيت عباد شمس نقي للقلي والطبخ.' },
-  { id: 7,  cat: 2, name: 'زيت ذرة 1 لتر', price: 110, old: null, stock: 90,  img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', desc: 'زيت ذرة خفيف وصحي للطبخ والقلي.' },
-  { id: 8,  cat: 2, name: 'سمن بلدي 700 جم', price: 285, old: 320, stock: 60,  img: 'https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', desc: 'سمن بلدي أصلي بطعم وريحة زمان.' },
-  { id: 9,  cat: 2, name: 'زيت زيتون بكر 500 مل', price: 240, old: null, stock: 70,  img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', desc: 'زيت زيتون بكر ممتاز، عصر أول على البارد.' },
-  { id: 10, cat: 2, name: 'سمن نباتي 1 كجم', price: 125, old: null, stock: 80,  img: 'https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', desc: 'سمن نباتي للطبخ والحلويات.' },
-  { id: 11, cat: 3, name: 'أرز أبيض 1 كجم', price: 42,  old: null, stock: 250, img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', desc: 'أرز أبيض حبة متوسطة، نضيف ومفروز.' },
-  { id: 12, cat: 3, name: 'أرز بسمتي 1 كجم', price: 95,  old: 110, stock: 120, img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', desc: 'أرز بسمتي طويل الحبة للكبسة والمندي.' },
-  { id: 13, cat: 3, name: 'مكرونة سباجيتي 400 جم', price: 28,  old: null, stock: 200, img: 'https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=80', desc: 'مكرونة سباجيتي من قمح فاخر، لا تلتصق.' },
-  { id: 14, cat: 3, name: 'عدس أصفر 1 كجم', price: 58,  old: null, stock: 160, img: 'https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80', desc: 'عدس أصفر مفروز لشوربة العدس والكشري.' },
-  { id: 15, cat: 3, name: 'فول بلدي 1 كجم', price: 48,  old: null, stock: 170, img: 'https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80', desc: 'فول بلدي حبة كبيرة للتدميس.' },
-  { id: 16, cat: 4, name: 'شاي أسود 100 كيس', price: 85,  old: 95,  stock: 130, img: 'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80', desc: 'شاي أسود فاخر بطعم قوي ولون ذهبي.' },
-  { id: 17, cat: 4, name: 'قهوة تركي 200 جم', price: 120, old: null, stock: 110, img: 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80', desc: 'قهوة تركي مطحونة طازة بوش مظبوط.' },
-  { id: 18, cat: 4, name: 'عصير برتقال 1 لتر', price: 45,  old: null, stock: 90,  img: 'https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80', desc: 'عصير برتقال طبيعي بدون مواد حافظة.' },
-  { id: 19, cat: 4, name: 'مياه معدنية 1.5 لتر × 6', price: 55,  old: null, stock: 200, img: 'https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80', desc: 'كرتونة مياه معدنية طبيعية 6 زجاجات.' },
-  { id: 20, cat: 4, name: 'مشروب غازي 2.25 لتر', price: 35,  old: null, stock: 150, img: 'https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80', desc: 'مشروب غازي بطعم الكولا، ساقع ومنعش.' },
-  { id: 21, cat: 5, name: 'لبن كامل الدسم 1 لتر', price: 42,  old: null, stock: 100, img: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80', desc: 'لبن طازج كامل الدسم مبستر.' },
-  { id: 22, cat: 5, name: 'جبنة قريش 500 جم', price: 65,  old: null, stock: 80,  img: 'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', desc: 'جبنة قريش بلدي طازة، خفيفة وصحية.' },
-  { id: 23, cat: 5, name: 'جبنة رومي 500 جم', price: 145, old: 160, stock: 70,  img: 'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', desc: 'جبنة رومي قديمة بطعم قوي أصيل.' },
-  { id: 24, cat: 5, name: 'زبادي طبيعي 170 جم × 4', price: 48,  old: null, stock: 120, img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80', desc: 'زبادي طبيعي كريمي، عبوة 4 قطع.' },
-  { id: 25, cat: 5, name: 'جبنة موزاريلا 400 جم', price: 95,  old: null, stock: 90,  img: 'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', desc: 'موزاريلا مبشورة تسيح للبيتزا والمعجنات.' },
-  { id: 26, cat: 6, name: 'بسكويت شوكولاتة 200 جم', price: 30,  old: null, stock: 180, img: 'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80', desc: 'بسكويت بالشوكولاتة، مقرمش ولذيذ مع الشاي.' },
-  { id: 27, cat: 6, name: 'شيبس بطاطس 150 جم', price: 25,  old: null, stock: 220, img: 'https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=800&q=80', desc: 'شيبس بطاطس مقرمش بطعم الجبنة.' },
-  { id: 28, cat: 6, name: 'شوكولاتة بالحليب 100 جم', price: 45,  old: 55,  stock: 160, img: 'https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=800&q=80', desc: 'شوكولاتة بالحليب بطعم غني وناعم.' }
+  { id: 1, cat: 1, name: 'تونة قطع في الزيت 185 جم', price: 68, old: 78, stock: 120, img: 'https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80', desc: 'تونة قطع فاخرة في زيت نباتي، جاهزة للسلطات والسندوتشات.', brand: 'صن شاين', size: '185 جم', sizeVal: 185, gallery: ['https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80'] },
+  { id: 2, cat: 1, name: 'فول مدمس معلب 400 جم', price: 22, old: null, stock: 200, img: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80', desc: 'فول مدمس جاهز على الأكل، بطعم بلدي أصيل.', brand: 'حدائق كاليفورنيا', size: '400 جم', sizeVal: 400, gallery: ['https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80'] },
+  { id: 3, cat: 1, name: 'ذرة حلوة معلبة 400 جم', price: 38, old: null, stock: 150, img: 'https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80', desc: 'ذرة حلوة ذهبية للسلطات والبيتزا.', brand: 'جرين جاينت', size: '400 جم', sizeVal: 400, gallery: ['https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80'] },
+  { id: 4, cat: 1, name: 'صلصة طماطم 400 جم', price: 28, old: 32, stock: 180, img: 'https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?auto=format&fit=crop&w=800&q=80', desc: 'صلصة طماطم مركزة بطعم طبيعي للطبخ اليومي.', brand: 'هاينز', size: '400 جم', sizeVal: 400, gallery: ['https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80'] },
+  { id: 5, cat: 1, name: 'حمص معلب 400 جم', price: 32, old: null, stock: 140, img: 'https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=800&q=80', desc: 'حمص جاهز للسلطات والفتة والحمص بالطحينة.', brand: 'حدائق كاليفورنيا', size: '400 جم', sizeVal: 400, gallery: ['https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80'] },
+  { id: 6, cat: 2, name: 'زيت عباد الشمس 1 لتر', price: 95, old: 110, stock: 100, img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', desc: 'زيت عباد شمس نقي للقلي والطبخ.', brand: 'عافية', size: '1 لتر', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80'] },
+  { id: 7, cat: 2, name: 'زيت ذرة 1 لتر', price: 110, old: null, stock: 90, img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', desc: 'زيت ذرة خفيف وصحي للطبخ والقلي.', brand: 'كريستال', size: '1 لتر', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80'] },
+  { id: 8, cat: 2, name: 'سمن بلدي 700 جم', price: 285, old: 320, stock: 60, img: 'https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', desc: 'سمن بلدي أصلي بطعم وريحة زمان.', brand: 'فودي', size: '700 جم', sizeVal: 700, gallery: ['https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80'] },
+  { id: 9, cat: 2, name: 'زيت زيتون بكر 500 مل', price: 240, old: null, stock: 70, img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', desc: 'زيت زيتون بكر ممتاز، عصر أول على البارد.', brand: 'بورجيس', size: '500 مل', sizeVal: 500, gallery: ['https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80'] },
+  { id: 10, cat: 2, name: 'سمن نباتي 1 كجم', price: 125, old: null, stock: 80, img: 'https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', desc: 'سمن نباتي للطبخ والحلويات.', brand: 'روابي', size: '1 كجم', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80'] },
+  { id: 11, cat: 3, name: 'أرز أبيض 1 كجم', price: 42, old: null, stock: 250, img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', desc: 'أرز أبيض حبة متوسطة، نضيف ومفروز.', brand: 'الضحى', size: '1 كجم', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80'] },
+  { id: 12, cat: 3, name: 'أرز بسمتي 1 كجم', price: 95, old: 110, stock: 120, img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', desc: 'أرز بسمتي طويل الحبة للكبسة والمندي.', brand: 'الضحى', size: '1 كجم', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80'] },
+  { id: 13, cat: 3, name: 'مكرونة سباجيتي 400 جم', price: 28, old: null, stock: 200, img: 'https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=80', desc: 'مكرونة سباجيتي من قمح فاخر، لا تلتصق.', brand: 'الملكة', size: '400 جم', sizeVal: 400, gallery: ['https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80'] },
+  { id: 14, cat: 3, name: 'عدس أصفر 1 كجم', price: 58, old: null, stock: 160, img: 'https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80', desc: 'عدس أصفر مفروز لشوربة العدس والكشري.', brand: 'الضحى', size: '1 كجم', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=80'] },
+  { id: 15, cat: 3, name: 'فول بلدي 1 كجم', price: 48, old: null, stock: 170, img: 'https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80', desc: 'فول بلدي حبة كبيرة للتدميس.', brand: 'الضحى', size: '1 كجم', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=80'] },
+  { id: 16, cat: 4, name: 'شاي أسود 100 كيس', price: 85, old: 95, stock: 130, img: 'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80', desc: 'شاي أسود فاخر بطعم قوي ولون ذهبي.', brand: 'ليبتون', size: '100 كيس', sizeVal: 200, gallery: ['https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80'] },
+  { id: 17, cat: 4, name: 'قهوة تركي 200 جم', price: 120, old: null, stock: 110, img: 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80', desc: 'قهوة تركي مطحونة طازة بوش مظبوط.', brand: 'عبد المعبود', size: '200 جم', sizeVal: 200, gallery: ['https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80'] },
+  { id: 18, cat: 4, name: 'عصير برتقال 1 لتر', price: 45, old: null, stock: 90, img: 'https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80', desc: 'عصير برتقال طبيعي بدون مواد حافظة.', brand: 'جهينة', size: '1 لتر', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80'] },
+  { id: 19, cat: 4, name: 'مياه معدنية 1.5 لتر × 6', price: 55, old: null, stock: 200, img: 'https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80', desc: 'كرتونة مياه معدنية طبيعية 6 زجاجات.', brand: 'نستله بيور لايف', size: '1.5 لتر × 6', sizeVal: 9000, gallery: ['https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80'] },
+  { id: 20, cat: 4, name: 'مشروب غازي 2.25 لتر', price: 35, old: null, stock: 150, img: 'https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80', desc: 'مشروب غازي بطعم الكولا، ساقع ومنعش.', brand: 'كوكاكولا', size: '2.25 لتر', sizeVal: 2250, gallery: ['https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80'] },
+  { id: 21, cat: 5, name: 'لبن كامل الدسم 1 لتر', price: 42, old: null, stock: 100, img: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80', desc: 'لبن طازج كامل الدسم مبستر.', brand: 'جهينة', size: '1 لتر', sizeVal: 1000, gallery: ['https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80'] },
+  { id: 22, cat: 5, name: 'جبنة قريش 500 جم', price: 65, old: null, stock: 80, img: 'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', desc: 'جبنة قريش بلدي طازة، خفيفة وصحية.', brand: 'فودي', size: '500 جم', sizeVal: 500, gallery: ['https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80'] },
+  { id: 23, cat: 5, name: 'جبنة رومي 500 جم', price: 145, old: 160, stock: 70, img: 'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', desc: 'جبنة رومي قديمة بطعم قوي أصيل.', brand: 'دومتي', size: '500 جم', sizeVal: 500, gallery: ['https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80'] },
+  { id: 24, cat: 5, name: 'زبادي طبيعي 170 جم × 4', price: 48, old: null, stock: 120, img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80', desc: 'زبادي طبيعي كريمي، عبوة 4 قطع.', brand: 'دانون', size: '170 جم × 4', sizeVal: 680, gallery: ['https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80'] },
+  { id: 25, cat: 5, name: 'جبنة موزاريلا 400 جم', price: 95, old: null, stock: 90, img: 'https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', desc: 'موزاريلا مبشورة تسيح للبيتزا والمعجنات.', brand: 'دومتي', size: '400 جم', sizeVal: 400, gallery: ['https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80'] },
+  { id: 26, cat: 6, name: 'بسكويت شوكولاتة 200 جم', price: 30, old: null, stock: 180, img: 'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80', desc: 'بسكويت بالشوكولاتة، مقرمش ولذيذ مع الشاي.', brand: 'أولكر', size: '200 جم', sizeVal: 200, gallery: ['https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=800&q=80'] },
+  { id: 27, cat: 6, name: 'شيبس بطاطس 150 جم', price: 25, old: null, stock: 220, img: 'https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=800&q=80', desc: 'شيبس بطاطس مقرمش بطعم الجبنة.', brand: 'شيبسي', size: '150 جم', sizeVal: 150, gallery: ['https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=800&q=80'] },
+  { id: 28, cat: 6, name: 'شوكولاتة بالحليب 100 جم', price: 45, old: 55, stock: 160, img: 'https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=800&q=80', desc: 'شوكولاتة بالحليب بطعم غني وناعم.', brand: 'كادبوري', size: '100 جم', sizeVal: 100, gallery: ['https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80', 'https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=800&q=80'] }
 ];
 
 function catName(id) {
@@ -86,6 +86,28 @@ function productById(id) {
   for (var i = 0; i < PRODUCTS.length; i++) if (PRODUCTS[i].id === id) return PRODUCTS[i];
   return null;
 }
+function productGallery(p) {
+  if (p.gallery && p.gallery.length) return p.gallery;
+  return [p.img];
+}
+var SIZE_BUCKETS = [
+  { id: 's1', label: 'حتى 250 جم', min: 0, max: 250 },
+  { id: 's2', label: '251 - 500 جم', min: 251, max: 500 },
+  { id: 's3', label: '501 جم - 1 كجم', min: 501, max: 1000 },
+  { id: 's4', label: 'أكثر من 1 كجم', min: 1001, max: Infinity }
+];
+function sizeBucketOf(p) {
+  var v = (typeof p.sizeVal === 'number') ? p.sizeVal : 0;
+  for (var i = 0; i < SIZE_BUCKETS.length; i++) if (v >= SIZE_BUCKETS[i].min && v <= SIZE_BUCKETS[i].max) return SIZE_BUCKETS[i].id;
+  return 's1';
+}
+function brandList() {
+  var seen = {}, out = [];
+  PRODUCTS.forEach(function (p) { if (p.brand && !seen[p.brand]) { seen[p.brand] = true; out.push(p.brand); } });
+  return out.sort();
+}
+function brandCount(b) { return PRODUCTS.filter(function (p) { return p.brand === b; }).length; }
+function sizeBucketCount(id) { return PRODUCTS.filter(function (p) { return sizeBucketOf(p) === id; }).length; }
 function fmt(n) { return Number(n).toLocaleString('en-US') + ' ' + CURRENCY; }
 function esc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -325,7 +347,7 @@ function addToCart(id, qty, btn) {
   var p = productById(id);
   if (btn) {
     var card = btn.closest('.product-card, .product-detail, .quickview-body, .fav-row');
-    var img = card ? card.querySelector('.product-media img, .detail-media img, .quickview-media img, img') : null;
+    var img = card ? card.querySelector('.product-media img, .slider-main, .quickview-media img, img') : null;
     flyToCart(img);
     var original = btn.innerHTML;
     btn.classList.add('added');
@@ -380,6 +402,10 @@ var priceMin = '';
 var priceMax = '';
 var offersOnly = false;
 var inStockOnly = false;
+var ratingMin = 0; // 0 = الكل، 4 = 4 نجوم فأكثر، 4.5 = 4.5 فأكثر
+var selectedBrands = [];
+var selectedSizes = [];
+var FILTER_SESSION_KEY = 'foody_filters_v1';
 
 function favBtnHtml(p) {
   var fav = isFav(p.id);
@@ -397,6 +423,7 @@ function productCardHtml(p, index) {
     '<div class="product-body">' +
     '<span class="product-cat">' + esc(catName(p.cat)) + '</span>' +
     '<h3><a href="product.html?id=' + p.id + '">' + esc(p.name) + '</a></h3>' +
+    '<p class="product-brand-size">' + esc(p.brand || '') + ' • ' + esc(p.size || '') + '</p>' +
     starsHtml(p) +
     '<p class="product-desc">' + esc(p.desc) + '</p>' +
     '<div class="product-price"><strong>' + fmt(p.price) + '</strong>' + old + '</div>' +
@@ -408,12 +435,15 @@ function productCardHtml(p, index) {
 function applyFilters(list) {
   var out = list.filter(function (p) {
     var okCat = activeCat === 0 || p.cat === activeCat;
-    var okSearch = !searchTerm || p.name.indexOf(searchTerm) !== -1 || p.desc.indexOf(searchTerm) !== -1 || catName(p.cat).indexOf(searchTerm) !== -1;
+    var okSearch = !searchTerm || p.name.indexOf(searchTerm) !== -1 || p.desc.indexOf(searchTerm) !== -1 || catName(p.cat).indexOf(searchTerm) !== -1 || (p.brand && p.brand.indexOf(searchTerm) !== -1);
     var okMin = priceMin === '' || p.price >= Number(priceMin);
     var okMax = priceMax === '' || p.price <= Number(priceMax);
     var okOffers = !offersOnly || !!p.old;
     var okStock = !inStockOnly || p.stock > 0;
-    return okCat && okSearch && okMin && okMax && okOffers && okStock;
+    var okRating = ratingMin === 0 || parseFloat(ratingOf(p)) >= ratingMin;
+    var okBrand = selectedBrands.length === 0 || selectedBrands.indexOf(p.brand) !== -1;
+    var okSize = selectedSizes.length === 0 || selectedSizes.indexOf(sizeBucketOf(p)) !== -1;
+    return okCat && okSearch && okMin && okMax && okOffers && okStock && okRating && okBrand && okSize;
   });
   var sorted = out.slice();
   if (sortBy === 'price-asc') sorted.sort(function (a, b) { return a.price - b.price; });
@@ -463,30 +493,118 @@ function renderCategories() {
 }
 function setCategory(id) {
   activeCat = id;
+  saveFiltersToSession();
   renderCategories();
+  renderSidebarFilters();
   renderProducts();
   var grid = document.getElementById('products-grid');
   if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
-function setSort(v) { sortBy = v; renderProducts(); }
+function setSort(v) { sortBy = v; saveFiltersToSession(); renderProducts(); }
 function setPriceFilter() {
   var mn = document.getElementById('price-min');
   var mx = document.getElementById('price-max');
   priceMin = mn ? mn.value.trim() : '';
   priceMax = mx ? mx.value.trim() : '';
+  saveFiltersToSession();
   renderProducts();
 }
-function toggleOffersOnly(el) { offersOnly = !!(el && el.checked); renderProducts(); }
-function toggleInStockOnly(el) { inStockOnly = !!(el && el.checked); renderProducts(); }
+function setPriceMaxFromRange(v) {
+  priceMax = String(v);
+  var mx = document.getElementById('price-max');
+  if (mx) mx.value = v;
+  var lbl = document.querySelector('.price-range-label');
+  if (lbl) lbl.textContent = 'حتى ' + v + ' ج.م';
+  saveFiltersToSession();
+  renderProducts();
+}
+function toggleOffersOnly(el) { offersOnly = !!(el && el.checked); saveFiltersToSession(); renderProducts(); }
+function toggleInStockOnly(el) { inStockOnly = !!(el && el.checked); saveFiltersToSession(); renderProducts(); }
 function clearFilters() {
   activeCat = 0; searchTerm = ''; sortBy = 'best'; priceMin = ''; priceMax = ''; offersOnly = false; inStockOnly = false;
+  ratingMin = 0; selectedBrands = []; selectedSizes = [];
+  try { sessionStorage.removeItem(FILTER_SESSION_KEY); } catch (e) {}
   var s = document.getElementById('search-input'); if (s) s.value = '';
   var so = document.getElementById('sort-select'); if (so) so.value = 'best';
-  var mn = document.getElementById('price-min'); if (mn) mn.value = '';
-  var mx = document.getElementById('price-max'); if (mx) mx.value = '';
-  var o = document.getElementById('offers-only'); if (o) o.checked = false;
-  var st = document.getElementById('in-stock-only'); if (st) st.checked = false;
-  renderCategories(); renderProducts();
+  renderCategories(); renderSidebarFilters(); renderProducts();
+}
+
+
+/* ---------- لوحة الفلاتر الجانبية ---------- */
+function renderSidebarFilters() {
+  var wrap = document.getElementById('filters-sidebar');
+  if (!wrap) return;
+  var h = '<div class="filters-card">';
+  h += '<div class="filters-head"><h3>فلترة المنتجات</h3><button type="button" class="btn btn-secondary btn-small" onclick="clearFilters()">مسح الكل ✕</button></div>';
+  h += '<div class="filter-group"><h4>التصنيف</h4>';
+  h += '<label class="filter-option"><input type="radio" name="f-cat" value="0"' + (activeCat === 0 ? ' checked' : '') + ' onchange="setCategory(0)"> الكل <span class="filter-count">' + PRODUCTS.length + '</span></label>';
+  CATEGORIES.forEach(function (c) {
+    var n = PRODUCTS.filter(function (p) { return p.cat === c.id; }).length;
+    h += '<label class="filter-option"><input type="radio" name="f-cat" value="' + c.id + '"' + (activeCat === c.id ? ' checked' : '') + ' onchange="setCategory(' + c.id + ')"> ' + esc(c.name) + ' <span class="filter-count">' + n + '</span></label>';
+  });
+  h += '</div>';
+  h += '<div class="filter-group"><h4>السعر (ج.م)</h4><div class="price-range"><label>من <input type="number" id="price-min" min="0" placeholder="0" value="' + esc(priceMin) + '" onchange="setPriceFilter()"></label><label>إلى <input type="number" id="price-max" min="0" placeholder="500" value="' + esc(priceMax) + '" onchange="setPriceFilter()"></label></div><input type="range" id="price-range" min="0" max="300" step="5" value="' + (priceMax === '' ? 300 : Number(priceMax)) + '" oninput="setPriceMaxFromRange(this.value)"><div class="price-range-label">حتى ' + (priceMax === '' ? 300 : Number(priceMax)) + ' ج.م</div></div>';
+  h += '<div class="filter-group"><h4>التقييم</h4>';
+  h += '<label class="filter-option"><input type="radio" name="f-rating" value="0"' + (ratingMin === 0 ? ' checked' : '') + ' onchange="setRatingFilter(0)"> الكل</label>';
+  h += '<label class="filter-option"><input type="radio" name="f-rating" value="4"' + (ratingMin === 4 ? ' checked' : '') + ' onchange="setRatingFilter(4)"> ★ 4 نجوم فأكثر</label>';
+  h += '<label class="filter-option"><input type="radio" name="f-rating" value="4.5"' + (ratingMin === 4.5 ? ' checked' : '') + ' onchange="setRatingFilter(4.5)"> ★ 4.5 فأكثر</label>';
+  h += '</div>';
+  h += '<div class="filter-group"><h4>الماركة</h4>';
+  brandList().forEach(function (b) {
+    var checked = selectedBrands.indexOf(b) !== -1 ? ' checked' : '';
+    h += '<label class="filter-option"><input type="checkbox" data-brand="' + esc(b) + '"' + checked + ' onchange="toggleBrandFilter(this)"> ' + esc(b) + ' <span class="filter-count">' + brandCount(b) + '</span></label>';
+  });
+  h += '</div>';
+  h += '<div class="filter-group"><h4>الحجم</h4>';
+  SIZE_BUCKETS.forEach(function (b) {
+    var checked = selectedSizes.indexOf(b.id) !== -1 ? ' checked' : '';
+    h += '<label class="filter-option"><input type="checkbox" data-size="' + b.id + '"' + checked + ' onchange="toggleSizeFilter(this)"> ' + b.label + ' <span class="filter-count">' + sizeBucketCount(b.id) + '</span></label>';
+  });
+  h += '</div>';
+  h += '<div class="filter-group"><h4>خيارات أخرى</h4>';
+  h += '<label class="filter-option"><input type="checkbox" id="offers-only"' + (offersOnly ? ' checked' : '') + ' onchange="toggleOffersOnly(this)"> العروض فقط</label>';
+  h += '<label class="filter-option"><input type="checkbox" id="in-stock-only"' + (inStockOnly ? ' checked' : '') + ' onchange="toggleInStockOnly(this)"> متوفر فقط</label>';
+  h += '</div></div>';
+  wrap.innerHTML = h;
+}
+function setRatingFilter(v) { ratingMin = Number(v); saveFiltersToSession(); renderProducts(); }
+function toggleBrandFilter(el) {
+  var b = el.getAttribute('data-brand');
+  var i = selectedBrands.indexOf(b);
+  if (el.checked && i === -1) selectedBrands.push(b);
+  if (!el.checked && i !== -1) selectedBrands.splice(i, 1);
+  saveFiltersToSession(); renderProducts();
+}
+function toggleSizeFilter(el) {
+  var s = el.getAttribute('data-size');
+  var i = selectedSizes.indexOf(s);
+  if (el.checked && i === -1) selectedSizes.push(s);
+  if (!el.checked && i !== -1) selectedSizes.splice(i, 1);
+  saveFiltersToSession(); renderProducts();
+}
+function saveFiltersToSession() {
+  try { sessionStorage.setItem(FILTER_SESSION_KEY, JSON.stringify({ activeCat: activeCat, sortBy: sortBy, priceMin: priceMin, priceMax: priceMax, offersOnly: offersOnly, inStockOnly: inStockOnly, ratingMin: ratingMin, brands: selectedBrands, sizes: selectedSizes, search: searchTerm })); } catch (e) {}
+}
+function restoreFiltersFromSession() {
+  try {
+    var raw = sessionStorage.getItem(FILTER_SESSION_KEY);
+    if (!raw) return;
+    var s = JSON.parse(raw);
+    if (typeof s.activeCat === 'number') activeCat = s.activeCat;
+    if (s.sortBy) sortBy = s.sortBy;
+    if (typeof s.priceMin !== 'undefined') priceMin = s.priceMin;
+    if (typeof s.priceMax !== 'undefined') priceMax = s.priceMax;
+    if (typeof s.offersOnly === 'boolean') offersOnly = s.offersOnly;
+    if (typeof s.inStockOnly === 'boolean') inStockOnly = s.inStockOnly;
+    if (typeof s.ratingMin === 'number') ratingMin = s.ratingMin;
+    if (s.brands) selectedBrands = s.brands;
+    if (s.sizes) selectedSizes = s.sizes;
+    if (s.search) searchTerm = s.search;
+  } catch (e) {}
+}
+function toggleFiltersSidebar() {
+  var sb = document.getElementById('filters-sidebar');
+  if (sb) sb.classList.toggle('open');
 }
 
 /* ---------- اقتراحات البحث ---------- */
@@ -527,7 +645,8 @@ function openQuickView(id) {
   body.innerHTML = '<div class="quickview-body"><div class="quickview-media"><img src="' + p.img + '" alt="' + esc(p.name) + '">' +
     (badge ? '<span class="badge ' + badge.cls + '">' + badge.text + '</span>' : '') + '</div>' +
     '<div class="quickview-info"><span class="product-cat">' + esc(catName(p.cat)) + '</span>' +
-    '<h3>' + esc(p.name) + '</h3>' + starsHtml(p) +
+    '<h3>' + esc(p.name) + '</h3>' +
+    '<p class="detail-brand-size">الماركة: <strong>' + esc(p.brand || '') + '</strong> • الحجم: <strong>' + esc(p.size || '') + '</strong></p>' + starsHtml(p) +
     '<p class="product-desc">' + esc(p.desc) + '</p>' +
     '<div class="product-price"><strong>' + fmt(p.price) + '</strong>' + (p.old ? '<del>' + fmt(p.old) + '</del>' : '') + '</div>' +
     '<p class="stock">متوفر: ' + p.stock + ' قطعة</p>' +
@@ -541,6 +660,57 @@ function closeQuickView() {
   var modal = document.getElementById('quickview-modal');
   if (modal) modal.classList.remove('open');
   document.body.style.overflow = '';
+}
+
+
+/* ---------- سلايدر صور تفاصيل المنتج ---------- */
+var sliderIndex = 0;
+var sliderProductId = 0;
+function sliderImages() {
+  var p = productById(sliderProductId);
+  return p ? productGallery(p) : [];
+}
+function sliderGo(i) {
+  var imgs = sliderImages();
+  if (!imgs.length) return;
+  sliderIndex = ((i % imgs.length) + imgs.length) % imgs.length;
+  var main = document.getElementById('slider-main');
+  if (main) main.src = imgs[sliderIndex];
+  var dots = document.querySelectorAll('.slider-dot');
+  for (var d = 0; d < dots.length; d++) dots[d].classList.toggle('active', d === sliderIndex);
+  var thumbs = document.querySelectorAll('.slider-thumb');
+  for (var t = 0; t < thumbs.length; t++) thumbs[t].classList.toggle('active', t === sliderIndex);
+}
+function sliderNext() { sliderGo(sliderIndex + 1); }
+function sliderPrev() { sliderGo(sliderIndex - 1); }
+function sliderHtml(p) {
+  var imgs = productGallery(p);
+  sliderIndex = 0; sliderProductId = p.id;
+  var badge = badgeOf(p);
+  var h = '<div class="detail-slider" id="detail-slider" tabindex="0" aria-label="صور المنتج">';
+  h += '<div class="slider-main-wrap"><img id="slider-main" class="slider-main" src="' + imgs[0] + '" alt="' + esc(p.name) + '">';
+  h += '<button type="button" class="slider-arrow prev" onclick="sliderPrev()" aria-label="الصورة السابقة">›</button>';
+  h += '<button type="button" class="slider-arrow next" onclick="sliderNext()" aria-label="الصورة التالية">‹</button>';
+  h += (badge ? '<span class="badge ' + badge.cls + '">' + badge.text + '</span>' : '') + '</div>';
+  h += '<div class="slider-dots">' + imgs.map(function (src, i) { return '<button type="button" class="slider-dot' + (i === 0 ? ' active' : '') + '" onclick="sliderGo(' + i + ')" aria-label="صورة ' + (i + 1) + '"></button>'; }).join('') + '</div>';
+  h += '<div class="slider-thumbs">' + imgs.map(function (src, i) { return '<button type="button" class="slider-thumb' + (i === 0 ? ' active' : '') + '" onclick="sliderGo(' + i + ')"><img src="' + src + '" alt="صورة ' + (i + 1) + ' من ' + esc(p.name) + '"></button>'; }).join('') + '</div></div>';
+  return h;
+}
+function initDetailSlider() {
+  var s = document.getElementById('detail-slider');
+  if (!s) return;
+  var startX = null;
+  s.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+  s.addEventListener('touchend', function (e) {
+    if (startX === null) return;
+    var dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 40) { if (dx < 0) sliderNext(); else sliderPrev(); }
+    startX = null;
+  }, { passive: true });
+  s.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); sliderNext(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); sliderPrev(); }
+  });
 }
 
 /* ---------- صفحة تفاصيل المنتج ---------- */
@@ -560,11 +730,10 @@ function renderProductPage() {
   var avg = reviews.length ? (reviews.reduce(function (s, r) { return s + r.rating; }, 0) / reviews.length).toFixed(1) : ratingOf(p);
   var related = PRODUCTS.filter(function (x) { return x.cat === p.cat && x.id !== p.id; }).slice(0, 4);
   wrap.innerHTML =
-    '<div class="product-detail"><div class="detail-media">' +
-    (badge ? '<span class="badge ' + badge.cls + '">' + badge.text + '</span>' : '') +
-    '<img src="' + p.img + '" alt="' + esc(p.name) + '"></div>' +
+    '<div class="product-detail">' + sliderHtml(p) +
     '<div class="detail-info"><span class="product-cat">' + esc(catName(p.cat)) + '</span>' +
-    '<h1>' + esc(p.name) + '</h1>' + starsHtml(p) +
+    '<h1>' + esc(p.name) + '</h1>' +
+    '<p class="detail-brand-size">الماركة: <strong>' + esc(p.brand || '') + '</strong> • الحجم: <strong>' + esc(p.size || '') + '</strong></p>' + starsHtml(p) +
     '<p class="product-desc">' + esc(p.desc) + '</p>' +
     '<div class="product-price"><strong>' + fmt(p.price) + '</strong>' + (p.old ? '<del>' + fmt(p.old) + '</del><span class="save">وفّر ' + fmt(p.old - p.price) + '</span>' : '') + '</div>' +
     '<p class="stock">متوفر: ' + p.stock + ' قطعة — التوصيل لحد باب البيت</p>' +
@@ -583,6 +752,7 @@ function renderProductPage() {
     '<button class="btn" type="submit">نشر التقييم</button></form></section>' +
     (related.length ? '<section class="section"><div class="section-head"><h2 class="section-title">منتجات مشابهة</h2><div class="gold-line"></div></div><div class="products-grid">' + related.map(productCardHtml).join('') + '</div></section>' : '');
   detailQty = 1;
+  initDetailSlider();
   observeReveals();
 }
 function changeDetailQty(d) {
@@ -785,6 +955,7 @@ function initHeaderScroll() {
 
 /* ---------- تهيئة ---------- */
 document.addEventListener('DOMContentLoaded', function () {
+  restoreFiltersFromSession();
   updateCartBadge();
   updateFavBadge();
   initHeaderScroll();
@@ -792,6 +963,9 @@ document.addEventListener('DOMContentLoaded', function () {
   renderCategories();
   renderBestSellers();
   renderProducts();
+  renderSidebarFilters();
+  var s0 = document.getElementById('search-input'); if (s0 && searchTerm) s0.value = searchTerm;
+  var so0 = document.getElementById('sort-select'); if (so0) so0.value = sortBy;
   renderCartDrawer();
   renderCartPage();
   renderCheckoutSummary();
